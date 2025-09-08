@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Modern Portfolio | Dark Theme</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script type="module" src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@7.1.0/dist/ionicons/ionicons.js"></script>
+
+<script>
+    tailwind.config = {
+        darkMode: 'class',
+        theme: {
+            extend: {
+                colors: {
+                    primary: '#0ea5e9',
+                    secondary: '#7e22ce',
+                    dark: '#0f172a',
+                    darker: '#020617',
+                },
+                fontFamily: {
+                    sans: ['Inter', 'sans-serif'],
+                },
+            }
+        }
+    }
+</script>
+<link rel="stylesheet" href="../../Css/style.css">
+
+
+</head>
+
+<body>
+
+
+    <nav class="fixed w-full bg-darker/80 backdrop-blur-sm z-50 shadow-lg">
+        <div class="container mx-auto px-6 py-4">
+            <div class="flex justify-between items-center">
+                <a href="#" class="text-2xl font-bold gradient-text">Portfolio</a>
+    
+                <!-- Mobile menu button -->
+                <div class="md:hidden">
+                    <button id="menu-toggle" class="text-slate-200 hover:text-primary focus:outline-none">
+                        <i class="fas fa-bars text-2xl"></i>
+                    </button>
+                </div>
+    
+                <!-- Desktop Menu -->
+                <div class="hidden md:flex space-x-8">
+                    <a href="../../index.html" class="nav-link">Home</a>
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#skills" class="nav-link">Skills</a>
+                    <a href="#projects" class="nav-link active">Projects</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                </div>
+            </div>
+    
+            <!-- Mobile Menu -->
+            <div id="mobile-menu" class="hidden md:hidden mt-4 pb-2">
+                <a href="../../index.html" class="block py-2 nav-link ">Home</a>
+                <a href="#about" class="block py-2 nav-link">About</a>
+                <a href="#skills" class="block py-2 nav-link">Skills</a>
+                <a href="#projects" class="block py-2 nav-link active">Projects</a>
+                <a href="#contact" class="block py-2 nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="text-center mb-16">
+        <div class="w-20 h-1 bg-gradient-to-r from-primary to-secondary mx-auto"></div>
+    </div>
+    <main class="p-6">
+        <h1 class="gradient-text">📊 Sales Data Analysis</h1>
+        <p class="subtitle">Exploring sales trends using Excel, SQL, and Power BI</p>
+    
+        <section class="project-card p-4 mt-6 card-hover">
+            <h2 class="gradient-text">Project Overview</h2>
+            <p>
+                This project analyzes a retail dataset to identify sales patterns,
+                high-performing products, and regional trends. The goal was to
+                provide actionable insights that improve business decisions.
+            </p>
+        </section>
+    
+        <section class="project-card p-4 mt-6 card-hover">
+            <h2 class="gradient-text">Tools & Technologies</h2>
+            <ul>
+                <li><ion-icon name="logo-microsoft"></ion-icon> Excel (Data Cleaning & Pivot Tables)</li>
+                <li><ion-icon name="server-outline"></ion-icon> SQL (Querying & Data Transformation)</li>
+                <li><ion-icon name="bar-chart-outline"></ion-icon> Power BI (Dashboards & Reports)</li>
+            </ul>
+        </section>
+    
+        <section class="project-card p-4 mt-6 card-hover">
+            <h2 class="gradient-text">Sample Visuals</h2>
+            <img src="../images/sales-dashboard.png" alt="Sales Dashboard Screenshot"
+                style="max-width:100%; border-radius:12px;">
+        </section>
+    
+        <section class="project-card p-4 mt-6 card-hover">
+            <h2 class="gradient-text">Key Outcomes</h2>
+            <ul>
+                <li>Identified 3 top-performing product categories with 40% of total revenue.</li>
+                <li>Optimized regional sales strategy by highlighting underperforming markets.</li>
+                <li>Developed interactive Power BI dashboard for leadership reporting.</li>
+            </ul>
+        </section>
+    
+        <section class="project-card p-4 mt-6 card-hover">
+            <h2 class="gradient-text">Explore More</h2>
+            <a class="btn-primary p-2 inline-block mt-2" href="https://public.tableau.com/" target="_blank"
+                rel="noopener noreferrer">
+                <ion-icon name="logo-tableau"></ion-icon> View Dashboard
+            </a><br><br>
+            <a class="btn-primary p-2 inline-block" href="https://github.com/yourusername/project-repo" target="_blank"
+                rel="noopener noreferrer">
+                <ion-icon name="logo-github"></ion-icon> View Code on GitHub
+            </a>
+        </section>
+    </main>
+
+
+    <div id="footer"></div>
+    
+    <script>
+        fetch("../../Parts/footer.html")
+            .then(response => response.text())
+            .then(data => {
+                document.getElementById("footer").innerHTML = data;
+            });
+    </script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
